@@ -17,6 +17,9 @@ public class Buoi_2 {
         Boolean logicC = true;
         Boolean ketQua1 = logicA && logicB && logicC;
         System.out.println("ketQua1: " + ketQua1);
+        //đây là dòng code mới
+        //git init là thêm một reposity mới
+        // git addd . là thêm một
 
 
 
